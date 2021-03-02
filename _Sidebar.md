@@ -11,8 +11,4 @@ ____________________
 #### [Storytelling](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storytelling)
 ***
 ### Collaboration
-#### Project Diary
-#### Meeting Notes
-#### Group Charter
-***
-#### Product Handover Notes
+#### [Collaboration](https://github.com/lolandrew1/conflictculturesportVR/wiki/Collaboration)
