@@ -1,4 +1,4 @@
-#Perspectives
+###Perspectives
 
 The various sides of the story are the perspectives of the foreign workers, the Qatar government, the Fédération Internationale de Football Association (FIFA), and the non-governmental organizations (NGOs).
 
@@ -12,7 +12,8 @@ The perspective of NGOs emphasizes the current violations of human rights occurr
  
 The perspective that is the focus is the point of view of the foreign workers. It is important for this perspective to be represented because it is an issue in Qatar that was brought up by hosting the World Cup. These large international events bring to light various issues, like violating human rights, that many people are not aware of. Foreign workers are used in Qatar to construct the facilities and participate in other operations necessary to host the World Cup of 2022. These workers are mistreated and abused for this global event and it is important that everybody is aware of the current situation in Qatar. More specifically, the audience for this perspective are the people that are part/involved in the World Cup of 2022.
  
-#Bibliography
+###Bibliography
+
 Kavaler, T. (2020, December 24). Foreign policy is the real Reason Qatar is HOSTING FIFA's World Cup. Retrieved February 16, 2021, from https://themedialine.org/by-region/foreign-policy-is-the-real-reason-qatar-is-hosting-fifas-world-cup/
 Peltz-Steele, R. J. (2016). The FIFA World Cup, Human Rights Goals and the Gulf Between. University of Massachusetts School of Law Scholarship Repository @ University of Massachusetts School of Law Faculty Publications.
 Reality check: Migrant Workers' Rights with Two Years to the Qatar 2022 World Cup. (n.d.). Retrieved February 16, 2021, from https://www.amnesty.org/en/latest/campaigns/2019/02/reality-check-migrant-workers-rights-with-two-years-to-qatar-2022-world-cup/#:~:text=Without%20the%20two%20million%20migrant,not%20be%20possible%20in%20Qatar.&text=But%20in%20the%20decade%20since,wages%20and%20excessive%20working%20hours.
