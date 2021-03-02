@@ -8,7 +8,7 @@ ____________________
 #### [Perspective Taking](https://github.com/lolandrew1/conflictculturesportVR/wiki/Perspective-Taking)
 ***
 ### Storytelling
-#### [Storytelling](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Ideation-and-Concept)
+#### [Storytelling](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storytelling)
 ***
 ### Collaboration
 #### Project Diary
