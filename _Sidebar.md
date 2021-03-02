@@ -8,12 +8,7 @@ ____________________
 #### [Perspective Taking](https://github.com/lolandrew1/conflictculturesportVR/wiki/Perspective-Taking)
 ***
 ### Storytelling
-####
-[Ideation](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Ideation-and-Concept)
-#### Elevator Pitch
-#### Design Process
-#### Pre-visualisations and Prototypes
-#### Audience Testing and Feedback
+#### [Storytelling](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Ideation-and-Concept)
 ***
 ### Collaboration
 #### Project Diary
