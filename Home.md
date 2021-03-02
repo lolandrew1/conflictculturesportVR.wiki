@@ -1,18 +1,14 @@
 ####
-[Introduction](https://github.com/dotsandspaces/conflictculturesportVR/wik
-i)
+[Introduction](https://github.com/dotsandspaces/conflictculturesportVR/wiki)
 ____________________
 ### Sport and Culture
-#### [Project Example - Taking a
-knee](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Taking-
-a-knee)
+#### [Project Example - Taking a knee](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Taking-a-knee)
 ***
 ### Perspective Taking
 ***
 ### Storytelling
 ####
-[Ideation](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Id
-eation-and-Concept)
+[Ideation](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Ideation-and-Concept)
 #### Elevator Pitch
 #### Design Process
 #### Pre-visualisations and Prototypes
