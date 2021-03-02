@@ -1,5 +1,5 @@
-####
-[Introduction](https://github.com/dotsandspaces/conflictculturesportVR/wiki)
+### Introduction
+#### [Introduction](https://github.com/dotsandspaces/conflictculturesportVR/wiki)
 ____________________
 ### Sport and Culture
 #### [Sports and Culture](https://github.com/lolandrew1/conflictculturesportVR/wiki/Sports-and-Culture)
