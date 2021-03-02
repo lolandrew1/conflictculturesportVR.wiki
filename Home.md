@@ -1,1 +1,1 @@
-space
+# Welcome to the FIFA 2022 Controversy Wiki!
