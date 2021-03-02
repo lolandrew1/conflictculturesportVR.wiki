@@ -12,4 +12,3 @@ ____________________
 ***
 ### Collaboration
 #### [Collaboration](https://github.com/lolandrew1/conflictculturesportVR/wiki/Collaboration)
-***
