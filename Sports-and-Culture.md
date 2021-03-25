@@ -18,6 +18,10 @@
 * Qatar’s social-political culture can historically be characterized by the exploitation of migrant workers, so this controversy isn’t an outlier for Qatar.
 > * “At the heart of the abuse faced by migrant workers is Qatar’s ‘Kafala’ system of sponsorship-based employment which legally binds foreign workers to their employers. Over the last decade, Amnesty International and others have shown how the system – which until recently prevented workers from changing jobs or even leaving the country without their employer’s permission – traps migrant workers in a cycle of abuse” (“Reality check: Migrant Workers' Rights with Two Years to the Qatar 2022 World Cup”, n.d.).
 
+* Many of the migrant workers are migrating from Kenya in order to escape their country of origin and seek a better life in Qatar
+> * “In recent years, temporary labor migration from Kenya to… Qatar… has increased significantly. Seeking to fill labor shortages in sectors such as construction and other service-based jobs ahead of the UAE Expo in 2020 and the Qatar World Cup in 2022, some Gulf countries and employers have turned to Kenya as a fresh source of inexpensive labor... For Kenyans, rising unemployment and instability at home, combined with the difficulty of gaining entry to Western countries and the GCC region’s economic growth and proximity, have piqued the interest of would-be migrants” (Malit Jr, 2016)
+
+
 ## What does the controversy reveal about the social-political culture? 
 * Qatar desires to be recognized as a modern and prospering country regardless if it requires violating the human rights of migrants. 
 > * “An investment in sports ... serves the purpose of putting the country on the map and gives them opportunities to build relations with many individuals and countries throughout the world. This is also part of Qatar’s branding efforts, along with migrant worker reforms, Reiche says, because it wants to be associated with the modern Arab state, like a Singapore of the Middle East” (Kavaler, 2020).
@@ -32,26 +36,21 @@
 * NGOs
 
 ## What is (are) the cultural context(s) that the controversy is occurring/occurred within? 
-* The cultural context that the controversy is occurring is that the Indian government claims that everything is fine; that the deaths are not an abnormal number caused by poor working conditions. They provided the statement in a press conference that “Considering the large size of our community, the number of deaths is quite normal”(“Have 1,200 World Cup workers really died in Qatar?)  
-* From what the Indian Government says about the issue, they compare proportions and comparisons of death to India and UK and it is normal
-* Whether what the Indian government is true or not, from our perspective, 1200 deaths is an alarming number, might not be for them. 
+* The cultural context that the controversy is occurring is that the Indian government claims that everything is fine; that the deaths are not an abnormal number caused by poor working conditions. 
+* > They provided the statement in a press conference that “Considering the large size of our community, the number of deaths is quite normal”(“Have 1,200 World Cup workers really died in Qatar?) 
+* > From what the government says about the issue, they compare proportions and comparisons of death to India and UK and says that it is normal
+* > Whether the statistics provided from the Indian government are true or not, while they don’t see the death toll as alarming, 1200 deaths is a glaring number that must be further examined. 
 
-## What do we know about this (these) culture(s)?
-* Many migrant workers were employed 
-* The economy went up significantly, the economy nearly tripled in Qatar between 2005 and 2009. Had one of the highest GDPs.
-* The world cup construction was left to Qatar
-* Qatar, although the economy is constantly getting better, was still a developing country
-* Despite poor working conditions, stemming from past abusive working conditions, workers are legally bound to employers and couldn’t leave
+* Another cultural context is the longstanding abuse faced by migrant workers.
+* > Qatar follows a sponsorship-based employment which legally binds foreign workers to their employers. 
+* > “The system – which until recently prevented workers from changing jobs or even leaving the country without their employer’s permission – traps migrant workers in a cycle of abuse. As such they are never able to escape from the horrible working conditions”(MIGRANT WORKERS RIGHTS WITH TWO YEARS TO THE QATAR 2022 WORLD CUP).
 
-## What is the conflict over? This could be economics, identity, politics, religions, and the list goes on. 
+* The government states that “recent reforms to Qatar’s labour laws have “transformed” the country’s labour market with the new non-discriminatory minimum wage providing additional financial security”(Qatar Reforms To Labour Laws Have Transformed The Market).
+* > “On Saturday, Qatar’s new minimum wage law came into effect, the latest in a series of reforms the country has implemented in recent years”
+* > “In August 2020, Qatar scrapped a rule requiring employers’ consent to change jobs”(Froilan Malit, Jr, 2016).
+* * > From the looks at what changes have been made by the government to help out the migrant workers, the situation seems much more promising. Updated labor laws, minimum wage, and scrapping the rule of consent of employers to change jobs sound very promising; however, the workers say otherwise. 
+ 
 
-* The conflict is over ethical and to an extent economic. 
-* Very poor working conditions: (not ethical at all, very dehumanizing)
-> * unsanitary
-> * unpaid wages
-> * excessive working hours
-> * Excessive labor
-* Want to have expendable labor that is very cheap, which is why they employ so many people but often have horrible working conditions and unpaid hours
-* The migrant workers come thinking that the job would be appealing, or have a better opportunity than back at home since the economy is very good, but it’s much worse
+
 
 
