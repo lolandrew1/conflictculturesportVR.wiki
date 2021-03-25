@@ -62,9 +62,56 @@
 * * > “The Confederation of African Football (CAF)Knowing was strapped for cash, Qatar put up the money for the event. They sponsored the congress. And in return, they were allowed to present their World Cup bid to the delegates with a vote on FIFA’s Executive Committee.”(Jerrad 2013).
 * > Overall, the disproportionate political and economic power in Qatar makes it an ideal place to host the World Cup despite allegations and claims about their working conditions.
 * Now why would migrant workers want to come to Qatar specifically?
-> > > Obviously people would travel and work abroad for better opportunities, but many migrant workers chose Qatar specifically because they won the right to host the world cup. It seems much more promising to look for opportunities in such a standing. 
+* * > Obviously people would travel and work abroad for better opportunities, but many migrant workers chose Qatar specifically because they won the right to host the world cup. It seems much more promising to look for opportunities in such a standing. 
 
- 
+## What do we know about this (these) culture(s)?
+* The economy went up significantly, the economy nearly tripled in Qatar between 2005 and 2009. Had one of the highest GDPs.
+* > The reason as to why the economies shot up significantly is because they looked towards sources of inexpensive labor and used it to gain significant profit. 
+* > They exploited migrant workers to do so. Workers came from places such as Kenya. “In recent years, temporary labor migration from Kenya to … Qatar … has increased significantly”(Froilan Malit, Jr, 2016).
+
+* The number of migrant workers are only expected to increase and it remains problematic because:
+* > These workers are looking for opportunities. Bilateral deals were signed by countries like Kenya to recruit workers in other countries. 
+* > The countries these migrant workers are from offer no formal institutions such as labor or welfare offices in the other countries to protect its nationals from abuse and exploitation.
+* > For example, Kenya diplomatic missions lack well-developed grievance and dispute resolution programs, counseling mechanisms, post arrival orientation programs, and contract verification and monitoring.
+* > These institutions are understaffed, which results in the inability to enforce labor protection and migration policy mandates.
+* > Overall, this results in workers undergoing serious abuse
+
+* Migrant working conditions are only growing worse especially in regards to legal aspects: 
+* > With a surplus of migrant workers, employers began abusing loopholes in these laws. 
+* > As migrant workers are not necessarily part of the regulatory system, they are vulnerable to illegal treatment, abuse, and horrible working conditions from employers. 
+
+* There is not much the government of the migrant workers can do:
+* > Taking a look at Kenya’s case, “In response to a high rate of reported labor abuses among Kenyan workers in the region, particularly domestic workers, Kenya imposed a ban on labor migration to [Qatar] in 2012; it then overturned the ban in November 2013”(Froilan Malit, Jr, 2016).
+* > Although this seemed promising, many individuals paid corrupt-officials to secure employment in other countries 
+* > The government tried using legislation to improve the situation:
+* * > “In 2007, the government sought to curb recruitment malpractices by enacting the Labor Institutions Act, which regulates cross-border recruitment by private employment agencies, including the registration requirements, agents’ obligations, and penalties for violations”
+* * > Due to the lack of labor laws, policies, and institutions, the workers were not protected and they suffered from systematic labor abuse.
+* > Overall, what the government did seemed to be ineffective in preventing domestic abuse and worker migration, but encouraged it to happen behind the scenes. 
+
+## What is the conflict over? This could be economics, identity, politics, religions, and the list goes on. 
+
+* Very poor working conditions and domestic abuse faced by migrant workers: (not ethical at all, very dehumanizing)
+* > Workers had many complaints regarding their working conditions
+* * > contract substitution
+* * > illegal and unethical recruitment practice
+* * > working violations such as illegal deduction of wages
+* * > withholding of passports
+* * > trafficking and servitude
+* > There were not only complaints about working conditions, but domestic abuse from employers as well: Kenyan domestic workers have reported 
+* * > physical 
+* * > Financial
+* * > Sexual maltreatment by their employers
+
+* Migrant workers being unable to receive the help they need is a political issue as well
+* > With how they are viewed as migrants in foreign countries and their home countries limited influence in these countries, migrant workers have fallen under a new category/group of people
+* > This group is excluded from governing labor law, which limits their ability to mediation and bring awareness to their plight
+* > With such harsh conditions and laws set against them, many migrant workers have given up on reporting their struggles and try their best to go down a gruesomely horrible path to make a living 
+
+
+
+
+
+
 
  
 
