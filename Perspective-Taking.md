@@ -12,7 +12,8 @@ The perspective of NGOs emphasizes the current violations of human rights occurr
  
 The perspective that is the focus is the point of view of the foreign workers. It is important for this perspective to be represented because it is an issue in Qatar that was brought up by hosting the World Cup. These large international events bring to light various issues, like violating human rights, that many people are not aware of. Foreign workers are used in Qatar to construct the facilities and participate in other operations necessary to host the World Cup of 2022. These workers are mistreated and abused for this global event and it is important that everybody is aware of the current situation in Qatar. More specifically, the audience for this perspective are the people that are part/involved in the World Cup of 2022.
 
-Bilbiography:
+
+Bibliography:
 
 A Kenyan Migrant Worker. (2020, August 24). I came to work in Qatar to pursue my dreams, but my life is a nightmare. Retrieved March 25, 2021, from https://www.hrw.org/news/2020/08/24/i-came-work-qatar-pursue-my-dreams-my-life-nightmare?promo=feature&amp;fbclid=IwAR0UBK9dicUW9DKp_bN5Fbz7v2DUmx8P2H3eTvLUrXrHxX5WBEHvLwJusDc
 
