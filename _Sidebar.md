@@ -11,7 +11,8 @@ ____________________
 #### [Storytelling](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storytelling)
 ***
 ### Collaboration
-#### [Collaboration](https://github.com/lolandrew1/conflictculturesportVR/wiki/Collaboration)
+#### [Team Charter](https://github.com/lolandrew1/conflictculturesportVR/wiki/Team-Charter)
+#### [Debrief 1](https://github.com/lolandrew1/conflictculturesportVR/wiki/Debrief-1)
 ***
 ### Storyboards
 #### [Migrant Worker Background](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-Migrant-Worker-Background)
