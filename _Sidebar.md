@@ -14,9 +14,9 @@ ____________________
 #### [Collaboration](https://github.com/lolandrew1/conflictculturesportVR/wiki/Collaboration)
 ***
 ### Storyboards
-#### [Migrant Worker Background](https://github.com/lolandrew1/conflictculturesportVR/wiki/Collaboration)
-#### [Qatar Background](https://github.com/lolandrew1/conflictculturesportVR/wiki/Collaboration)
-#### [Migrant Worker Living Conditions](https://github.com/lolandrew1/conflictculturesportVR/wiki/Collaboration)
-#### [FIFA/Qatar Response](https://github.com/lolandrew1/conflictculturesportVR/wiki/Collaboration)
-#### [Storyboard Discussion](https://github.com/lolandrew1/conflictculturesportVR/wiki/Collaboration)
+#### [Migrant Worker Background](https://github.com/lolandrew1/conflictculturesportVR/wiki/Migrant-Worker-Background)
+#### [Qatar Background](https://github.com/lolandrew1/conflictculturesportVR/wiki/Qatar-Background)
+#### [Migrant Worker Living Conditions](https://github.com/lolandrew1/conflictculturesportVR/wiki/Migrant-Worker-Living-Conditions)
+#### [FIFA/Qatar Response](https://github.com/lolandrew1/conflictculturesportVR/wiki/FIFA-Qatar-Response)
+#### [Storyboard Discussion](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard-Discussion)
 ***
