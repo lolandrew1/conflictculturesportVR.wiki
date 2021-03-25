@@ -21,5 +21,5 @@ ____________________
 #### [Competitive Audit](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-Competitive-Audit)
 ***
 ### Feedback
-#### [Staging Post 1 Feedback](https://github.com/lolandrew1/conflictculturesportVR/wiki/Feedback)
+#### [Staging Post 1 Feedback](https://github.com/lolandrew1/conflictculturesportVR/wiki/Staging-Post-1-Feedback)
 ***
