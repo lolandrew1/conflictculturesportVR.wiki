@@ -7,7 +7,9 @@
 > * “Between 2010 and 2013, more than 1,200 labor migrants working in Qatar’s construction sector died, with another 4,000 deaths projected by the start of the event. Foreign workers are subject to conditions of forced labor, human trafficking, and indefinite detention. Advocacy groups cite deplorable living and working conditions, coupled with lax legal protections for workers, as the main culprits. Absent significant improvements in worker welfare, Qatar’s World Cup will be remembered as a human rights tragedy” (Ganji, n.d.)
 
 * Conflict between what FIFA stands for (it’s mission) and the exploitation of migrant workers
+> * “Our mission is to oversee and communicate quantified facts about FIFA in order to influence and increase transparency and accountability, to reduce opportunities for corruption, to ensure that human rights are respected.” (FIFA, 2021)
  
+
 ## What role does culture have in the controversy? 
 
 * Qatar is a developing country that wants to gain international standing
