@@ -34,13 +34,13 @@ https://www.theguardian.com/global-development/2021/feb/23/revealed-migrant-work
 * FIFA Watch, FIFA Watch, 2021, fifa.watch/mission-vision-values/. 
 * Froilan Malit, Jr. and Ali Al Youha. “Kenyan Migration to the Gulf Countries: Balancing Economic Interests and Worker Protection.” Migrationpolicy.org, 9 July 2020, www.migrationpolicy.org/article/kenyan-migration-gulf-countries-balancing-economic-interests-and-worker-protection. 
 * https://www.theguardian.com/football/2017/nov/14/fifa-bribery-corruption-trial-qatar-2022-world-cup
-*https://sites.duke.edu/wcwp/research-projects/world-cup-site-selection-process/2022-world-cup-qatar/
-*https://www.dailymail.co.uk/sport/sportsnews/article-3173358/Simon-Brodkin-reveals-cash-threw-FIFA-President-Sepp-Blatter-600-money-police-gave-back.html
-*https://www.theguardian.com/football/2019/feb/15/sportswashing-europes-biggest-clubs-champions-league-owners-sponsors-uefa
-*https://www.history.com/this-day-in-history/sepp-blatter-announces-resignation-fifa-corruption
-*https://www.fotmob.com/news/qewk7oq9sapl1nfw0onfddfvg/fifa-president-infantino-pledges-best-ever-world-cup-in-qatar
-*https://www.fifa.com/who-we-are/photos/galleries/fifa-president-gianni-infantino-in-qatar-2782161#fifa-president-infantino-meets-the-qatar-prime-minister-2782189
-*https://www.hrw.org/news/2020/08/24/i-came-work-qatar-pursue-my-dreams-my-life-nightmare?promo=feature&fbclid=IwAR0UBK9dicUW9DKp_bN5Fbz7v2DUmx8P2H3eTvLUrXrHxX5WBEHvLwJusDc
-*https://www.nytimes.com/2020/04/06/sports/soccer/qatar-and-russia-bribery-world-cup-fifa.html
-*https://www.theguardian.com/global-development/2021/feb/23/revealed-migrant-worker-deaths-qatar-fifa-world-cup-2022
+* https://sites.duke.edu/wcwp/research-projects/world-cup-site-selection-process/2022-world-cup-qatar/
+* https://www.dailymail.co.uk/sport/sportsnews/article-3173358/Simon-Brodkin-reveals-cash-threw-FIFA-President-Sepp-Blatter-600-money-police-gave-back.html
+* https://www.theguardian.com/football/2019/feb/15/sportswashing-europes-biggest-clubs-champions-league-owners-sponsors-uefa
+* https://www.history.com/this-day-in-history/sepp-blatter-announces-resignation-fifa-corruption
+* https://www.fotmob.com/news/qewk7oq9sapl1nfw0onfddfvg/fifa-president-infantino-pledges-best-ever-world-cup-in-qatar
+* https://www.fifa.com/who-we-are/photos/galleries/fifa-president-gianni-infantino-in-qatar-2782161#fifa-president-infantino-meets-the-qatar-prime-minister-2782189
+* https://www.hrw.org/news/2020/08/24/i-came-work-qatar-pursue-my-dreams-my-life-nightmare?promo=feature&fbclid=IwAR0UBK9dicUW9DKp_bN5Fbz7v2DUmx8P2H3eTvLUrXrHxX5WBEHvLwJusDc
+* https://www.nytimes.com/2020/04/06/sports/soccer/qatar-and-russia-bribery-world-cup-fifa.html
+* https://www.theguardian.com/global-development/2021/feb/23/revealed-migrant-worker-deaths-qatar-fifa-world-cup-2022
 
