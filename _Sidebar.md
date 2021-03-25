@@ -16,7 +16,7 @@ ____________________
 ### Storyboards
 #### [Migrant Worker Background](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-Migrant-Worker-Background)
 #### [Qatar World Cup Background](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-Qatar-World-Cup-Background)
-#### [Migrant Worker Living Conditions](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-Migrant-Worker-Living-Conditions)
+#### [Sports Fan Viewing News](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-Sports-Fan-Viewing-News)
 #### [FIFA Qatar Response](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-FIFA-Qatar-Response)
 #### [Competitive Audit](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-Competitive-Audit)
 ***
