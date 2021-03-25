@@ -6,6 +6,7 @@ ____________________
 ***
 ### Perspective Taking
 #### [Perspective Taking](https://github.com/lolandrew1/conflictculturesportVR/wiki/Perspective-Taking)
+#### [Works Cited](https://github.com/lolandrew1/conflictculturesportVR/wiki/Works-Cited)
 ***
 ### Storytelling
 #### [Storytelling](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storytelling)
