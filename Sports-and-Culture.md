@@ -62,7 +62,7 @@
 * * > “The Confederation of African Football (CAF)Knowing was strapped for cash, Qatar put up the money for the event. They sponsored the congress. And in return, they were allowed to present their World Cup bid to the delegates with a vote on FIFA’s Executive Committee.”(Jerrad 2013).
 * > Overall, the disproportionate political and economic power in Qatar makes it an ideal place to host the World Cup despite allegations and claims about their working conditions.
 * Now why would migrant workers want to come to Qatar specifically?
-* * > Obviously people would travel and work abroad for better opportunities, but many migrant workers chose Qatar specifically because they won the right to host the world cup. It seems much more promising to look for opportunities in such a standing. 
+> > > Obviously people would travel and work abroad for better opportunities, but many migrant workers chose Qatar specifically because they won the right to host the world cup. It seems much more promising to look for opportunities in such a standing. 
 
  
 
