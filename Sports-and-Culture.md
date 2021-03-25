@@ -49,6 +49,23 @@
 * > “On Saturday, Qatar’s new minimum wage law came into effect, the latest in a series of reforms the country has implemented in recent years”
 * > “In August 2020, Qatar scrapped a rule requiring employers’ consent to change jobs”(Froilan Malit, Jr, 2016).
 * * > From the looks at what changes have been made by the government to help out the migrant workers, the situation seems much more promising. Updated labor laws, minimum wage, and scrapping the rule of consent of employers to change jobs sound very promising; however, the workers say otherwise. 
+* * > “migrant workers [tell] of their continued struggle while trying to change jobs, with the majority of those interviewed … saying they experienced delays in the process as well as threats, harassment and exploitation by the sponsor, with some of the workers ending up in prison and eventually deported”(Froilan Malit, Jr, 2016)).
+
+* Another cultural context is Qatar’s role on the world soccer stage.
+* > What is Qatar’s relation to soccer?
+* * > They were able to connect people through soccer and harness the political, economic, and social aspects dimensions of it
+* * > Qatar was able to gain partnerships with world-renowned soccer players like Lionel Messi and earned a reputation for foreign players to seek a professional move to the country, enhancing the overall popularity of the sport.
+* > Why was Qatar chosen to host?
+* * > Fifa has admitted preferences for hosting the world cup in countries like Qatar due to the lack of democracy 
+* * > In a direct quote provided by the secretary general of FIFA, he said that “When you have a very strong head of state who can decide, as maybe [President Vladimir] Putin can do in 2018...that is easier for us organizers than a country such as Germany, where you have to negotiate at different levels”(Jerrad, 2013).
+* > Not to mention, Qatar having a booming economy and high GDP helped
+* * > “The Confederation of African Football (CAF)Knowing was strapped for cash, Qatar put up the money for the event. They sponsored the congress. And in return, they were allowed to present their World Cup bid to the delegates with a vote on FIFA’s Executive Committee.”(Jerrad 2013).
+* > Overall, the disproportionate political and economic power in Qatar makes it an ideal place to host the World Cup despite allegations and claims about their working conditions.
+* Now why would migrant workers want to come to Qatar specifically?
+* * > Obviously people would travel and work abroad for better opportunities, but many migrant workers chose Qatar specifically because they won the right to host the world cup. It seems much more promising to look for opportunities in such a standing. 
+
+ 
+
  
 
 
