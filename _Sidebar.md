@@ -18,5 +18,5 @@ ____________________
 #### [Qatar World Cup Background](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-Qatar-World-Cup-Background)
 #### [Migrant Worker Living Conditions](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-Migrant-Worker-Living-Conditions)
 #### [FIFA Qatar Response](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-FIFA-Qatar-Response)
-#### [Storyboard Discussion](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard-Discussion)
+#### [Competitive Audit](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-Competitive-Audit)
 ***
