@@ -1,4 +1,4 @@
-![](https://github.com/lolandrew1/conflictculturesportVR/blob/master/storyboards/walkingtowork.png) - Walking to work
+![](https://github.com/lolandrew1/conflictculturesportVR/blob/master/storyboards/walkingtowork.png)
 ![](https://github.com/lolandrew1/conflictculturesportVR/blob/master/storyboards/arrive%20to%20work%20early%20.jpg)
 ![](https://github.com/lolandrew1/conflictculturesportVR/blob/master/storyboards/arrives%20to%20room.jpg)
 ![](https://github.com/lolandrew1/conflictculturesportVR/blob/master/storyboards/book%20plane%20.jpg)
