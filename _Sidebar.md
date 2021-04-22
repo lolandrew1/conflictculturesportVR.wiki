@@ -30,7 +30,7 @@ ____________________
 #### [Prototypes](https://github.com/lolandrew1/conflictculturesportVR/wiki/Prototypes)
 ***
 ### Trailer
-#### [Trailer](https://github.com/lolandrew1/conflictculturesportVR/wiki/Prototypes)
+#### [Trailer](https://github.com/lolandrew1/conflictculturesportVR/wiki/Trailer)
 ***
 ### Feedback
 #### [Staging Post 1 Feedback](https://github.com/lolandrew1/conflictculturesportVR/wiki/Staging-Post-1-Feedback)
