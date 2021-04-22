@@ -23,7 +23,7 @@ ____________________
 #### [Competitive Audit](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-Competitive-Audit)
 ***
 ### Prototypes
-#### [Prototypes](https://github.com/lolandrew1/conflictculturesportVR/wiki/Staging-Post-1-Feedback)
+#### [Prototypes](https://github.com/lolandrew1/conflictculturesportVR/wiki/Prototypes)
 ***
 ***
 ### Feedback
