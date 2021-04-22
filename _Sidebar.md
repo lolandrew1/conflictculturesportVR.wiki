@@ -24,7 +24,7 @@ ____________________
 #### [Competitive Audit](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-Competitive-Audit)
 ***
 ### Wireframe
-#### [Wireframe](https://github.com/lolandrew1/conflictculturesportVR/wiki/Prototypes)
+#### [Wireframe](https://github.com/lolandrew1/conflictculturesportVR/wiki/Wireframe)
 ***
 ### Prototypes
 #### [Prototypes](https://github.com/lolandrew1/conflictculturesportVR/wiki/Prototypes)
