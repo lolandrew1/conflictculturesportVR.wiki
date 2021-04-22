@@ -23,9 +23,14 @@ ____________________
 #### [FIFA Qatar Response](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-FIFA-Qatar-Response)
 #### [Competitive Audit](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-Competitive-Audit)
 ***
+### Wireframe
+#### [Wireframe](https://github.com/lolandrew1/conflictculturesportVR/wiki/Prototypes)
+***
 ### Prototypes
 #### [Prototypes](https://github.com/lolandrew1/conflictculturesportVR/wiki/Prototypes)
 ***
+### Trailer
+#### [Trailer](https://github.com/lolandrew1/conflictculturesportVR/wiki/Prototypes)
 ***
 ### Feedback
 #### [Staging Post 1 Feedback](https://github.com/lolandrew1/conflictculturesportVR/wiki/Staging-Post-1-Feedback)
