@@ -37,7 +37,7 @@
 - ##### [Sports Fan Viewing News](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-Sports-Fan-Viewing-News)
 - ##### [FIFA Qatar Response](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-FIFA-Qatar-Response)
 #### Wireframe
-- ##### [Wireframe](https://github.com/lolandrew1/conflictculturesportVR/wiki/Wireframe)
+- ##### [Wireframe](https://github.com/lolandrew1/conflictculturesportVR/wiki/Wireframe_a)
 #### Prototypes
 - ##### [Prototypes](https://github.com/lolandrew1/conflictculturesportVR/wiki/Prototypes_a)
 #### Trailer
