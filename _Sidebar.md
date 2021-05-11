@@ -1,6 +1,6 @@
 ### Introduction
 #### [Introduction](https://github.com/lolandrew1/conflictculturesportVR/wiki/)
-#### [Trailer](https://github.com/lolandrew1/conflictculturesportVR/trailer/)
+#### [Trailer](https://github.com/lolandrew1/conflictculturesportVR/wiki/Trailer/)
 ***
 ### Story Development
 #### [Play Testing](https://github.com/lolandrew1/conflictculturesportVR/wiki/Play-Testing)
