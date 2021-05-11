@@ -35,7 +35,6 @@
 - ##### [Qatar World Cup Background](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-Qatar-World-Cup-Background)
 - ##### [Sports Fan Viewing News](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-Sports-Fan-Viewing-News)
 - ##### [FIFA Qatar Response](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-FIFA-Qatar-Response)
-- ##### [Competitive Audit](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboard:-Competitive-Audit)
 #### Wireframe
 - ##### [Wireframe](https://github.com/lolandrew1/conflictculturesportVR/wiki/Wireframe)
 #### Prototypes
