@@ -1,5 +1,5 @@
 ### Introduction
-#### [Introduction](https://github.com/lolandrew1/conflictculturesportVR/wiki/Powerless)
+#### [Introduction](https://github.com/lolandrew1/conflictculturesportVR/wiki/)
 ____________________
 ### Story Development
 #### [Play Testing](https://github.com/lolandrew1/conflictculturesportVR/wiki/Sports-and-Culture)
