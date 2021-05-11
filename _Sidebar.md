@@ -14,7 +14,7 @@ ____________________
 #### [Reflection](https://github.com/lolandrew1/conflictculturesportVR/wiki/Reflection)
 ***
 ### Team Biography
-#### [Team Biography](https://github.com/lolandrew1/conflictculturesportVR/wiki/Sports-and-Culture)
+#### [Team Biography](https://github.com/lolandrew1/conflictculturesportVR/wiki/Team-Biography)
 ***
 ### Material Archive
 #### Sport and Culture
