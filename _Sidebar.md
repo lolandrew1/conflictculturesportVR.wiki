@@ -25,6 +25,8 @@
 - ##### [Works Cited](https://github.com/lolandrew1/conflictculturesportVR/wiki/Works-Cited)
 #### Storytelling
 - ##### [Storytelling](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storytelling)
+#### Personas
+- ##### [Personas](https://github.com/lolandrew1/conflictculturesportVR/wiki/Personas_a)
 #### Collaboration
 - ##### [Team Charter](https://github.com/lolandrew1/conflictculturesportVR/wiki/Team-Charter)
 - ##### [Meeting Notes](https://github.com/lolandrew1/conflictculturesportVR/wiki/Meeting-Notes)
