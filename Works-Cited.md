@@ -58,6 +58,7 @@ Qatar: Migrant Workers Strike Over Work Conditions. (2018, August 8). Retrieved 
 World Cup 2022: Qatar still failing to protect workers' rights, says Amnesty International. (2019, September 19). Retrieved March 02, 2021, from https://www.bbc.com/sport/football/49747688
  
 Videos:
+
 Russia Today - https://www.youtube.com/watch?v=vRXktlS4OOA
 WION News - https://www.youtube.com/watch?v=u_rLf2yAr_s
 Amnesty International - https://www.youtube.com/watch?v=BCzEJvH0p5I
