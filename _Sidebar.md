@@ -6,7 +6,7 @@ ____________________
 #### [Personas](https://github.com/lolandrew1/conflictculturesportVR/wiki/Personas)
 ***
 ### Mockups
-#### [Storyboards](https://github.com/lolandrew1/conflictculturesportVR/wiki/Sports-and-Culture)
+#### [Storyboards](https://github.com/lolandrew1/conflictculturesportVR/wiki/Storyboards)
 #### [Wireframe](https://github.com/lolandrew1/conflictculturesportVR/wiki/Wireframe)
 #### [Prototype](https://github.com/lolandrew1/conflictculturesportVR/wiki/Sports-and-Culture)
 ***
