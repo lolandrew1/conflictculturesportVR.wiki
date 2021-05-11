@@ -1,5 +1,5 @@
 ## Description of format:
-he VR experience is a documentary format, thus not including any decision making. The user will be the migrant worker Mohammad and will go through its journey from starting home in Bangladesh to working in Qatar. The user will interact with characters in the story and listen to the dialogue of other characters. The dialogue of Mohammad is preset, so the user will not have to do any decision making in the experience. The events and stories in our experience are based on and similar to real-life events.
+The VR experience is a documentary format, thus not including any decision making. The user will be the migrant worker Mohammad and will go through its journey from starting home in Bangladesh to working in Qatar. The user will interact with characters in the story and listen to the dialogue of other characters. The dialogue of Mohammad is preset, so the user will not have to do any decision making in the experience. The events and stories in our experience are based on and similar to real-life events.
 
 ***
 
