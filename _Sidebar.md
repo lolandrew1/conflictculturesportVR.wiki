@@ -3,7 +3,7 @@
 ____________________
 ### Story Development
 #### [Play Testing](https://github.com/lolandrew1/conflictculturesportVR/wiki/Play-Testing)
-#### [Personas](https://github.com/lolandrew1/conflictculturesportVR/wiki/Sports-and-Culture)
+#### [Personas](https://github.com/lolandrew1/conflictculturesportVR/wiki/Personas)
 ***
 ### Mockups
 #### [Storyboards](https://github.com/lolandrew1/conflictculturesportVR/wiki/Sports-and-Culture)
