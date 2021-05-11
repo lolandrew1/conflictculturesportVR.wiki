@@ -38,7 +38,7 @@
 #### Wireframe
 - ##### [Wireframe](https://github.com/lolandrew1/conflictculturesportVR/wiki/Wireframe)
 #### Prototypes
-- ##### [Prototypes_a](https://github.com/lolandrew1/conflictculturesportVR/wiki/Prototypes_a)
+- ##### [Prototypes](https://github.com/lolandrew1/conflictculturesportVR/wiki/Prototypes_a)
 #### Trailer
 - ##### [Trailer](https://github.com/lolandrew1/conflictculturesportVR/wiki/Trailer_a)
 #### Feedback
