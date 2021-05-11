@@ -12,7 +12,7 @@
 
 
 ## Sam
-Sam is an investigative journalist who focuses on human rights issues. He was intrigued by what is going on in Qatar ahead of the World Cup as it tied to his work, and made it a priority of his to shine light on the issue and try to pin responsibility on the people responsible for the deaths of the workers.
+- Sam is an investigative journalist who focuses on human rights issues. He was intrigued by what is going on in Qatar ahead of the World Cup as it tied to his work, and made it a priority of his to shine light on the issue and try to pin responsibility on the people responsible for the deaths of the workers.
 
 ## Shaping our target audience 
 
