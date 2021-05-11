@@ -7,7 +7,7 @@ ____________________
 ***
 ### Mockups
 #### [Storyboards](https://github.com/lolandrew1/conflictculturesportVR/wiki/Sports-and-Culture)
-#### [Wireframe](https://github.com/lolandrew1/conflictculturesportVR/wiki/Sports-and-Culture)
+#### [Wireframe](https://github.com/lolandrew1/conflictculturesportVR/wiki/Wireframe)
 #### [Prototype](https://github.com/lolandrew1/conflictculturesportVR/wiki/Sports-and-Culture)
 ***
 ### Experience
