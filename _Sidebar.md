@@ -11,7 +11,7 @@ ____________________
 #### [Prototype](https://github.com/lolandrew1/conflictculturesportVR/wiki/Sports-and-Culture)
 ***
 ### Experience
-#### [Reflection](https://github.com/lolandrew1/conflictculturesportVR/wiki/Sports-and-Culture)
+#### [Reflection](https://github.com/lolandrew1/conflictculturesportVR/wiki/Reflection)
 ***
 ### Team Biography
 #### [Reflection](https://github.com/lolandrew1/conflictculturesportVR/wiki/Sports-and-Culture)
