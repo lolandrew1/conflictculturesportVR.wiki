@@ -1,6 +1,7 @@
 ## Works Cited
 
-Websites:
+### Websites:
+
 ADHRB. (2019, April 9). The 2022 World Cup in Qatar: human rights violations, workers exploitation and corruption. Retrieved March 25, 2021, from
 https://www.adhrb.org/2019/04/the-2022-world-cup-in-qatar-human-rights-violations-workers-exploitation-and-corruption/
 
@@ -56,8 +57,10 @@ Stephenson, Wesley. “Have 1,200 World Cup Workers Really Died in Qatar?” BBC
 
 Qatar: Migrant Workers Strike Over Work Conditions. (2018, August 8). Retrieved May 11, 2021, from https://www.hrw.org/news/2019/08/08/qatar-migrant-workers-strike-over-work-conditions
 World Cup 2022: Qatar still failing to protect workers' rights, says Amnesty International. (2019, September 19). Retrieved March 02, 2021, from https://www.bbc.com/sport/football/49747688
- 
-Videos:
+
+***
+
+### Videos:
 
 Russia Today - https://www.youtube.com/watch?v=vRXktlS4OOA
 
@@ -69,7 +72,9 @@ Wocomo Docs - https://www.youtube.com/watch?v=mZhgV4LaMpw
 
 The Guardian - https://youtu.be/e5R9Ur44XV8
  
-Prototype Images:
+***
+
+### Prototype Images:
 
 https://www.earthcam.net/graphics/products/showcase/360camerakit/360Cam_example_Roper.jpg
 
