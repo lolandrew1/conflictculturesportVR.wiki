@@ -60,20 +60,33 @@ World Cup 2022: Qatar still failing to protect workers' rights, says Amnesty Int
 Videos:
 
 Russia Today - https://www.youtube.com/watch?v=vRXktlS4OOA
+
 WION News - https://www.youtube.com/watch?v=u_rLf2yAr_s
+
 Amnesty International - https://www.youtube.com/watch?v=BCzEJvH0p5I
+
 Wocomo Docs - https://www.youtube.com/watch?v=mZhgV4LaMpw
+
 The Guardian - https://youtu.be/e5R9Ur44XV8
  
 Prototype Images:
+
 https://www.earthcam.net/graphics/products/showcase/360camerakit/360Cam_example_Roper.jpg
+
 http://punkoryan.com/wp-content/uploads/2008/06/rj_artgallery_pano_200608_0.jpg
+
 https://pbs.twimg.com/media/CKDJEpMVEAADzPL.jpg
+
 https://www.clipartkey.com/view/mmbhow_broadcast-camera-png/
+
 https://www.shutterstock.com%2Fsearch%2Fstadium%2Bconstruction&psig=AOvVaw3qwjbm5_7Tt45wDHkGjil4&ust=1620679429085000&source=images&cd=vfe&ved=0CA0QjhxqFwoTCPjVzr67vfACFQAAAAAdAAAAABAs
+
 https://www.dreamstime.com/stock-photo-abandoned-chess-room-panorama-panoramic-shot-interior-full-spherical-degree-equirectangular-projection-image70726783
+
 https://locationtextures.com/panoramas/Abandoned-hdri/
+
 http://www.ignorancia.org/wp-content/uploads/panoramas/the-office/sm_office-85.jpg
+
 https://www.bangkokpost.com/world/1742009/qatar-unveils-2022-world-cup-logo-round-the-globe
 
 
