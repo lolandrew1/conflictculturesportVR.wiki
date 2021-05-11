@@ -25,7 +25,7 @@ Reviewer #2 (Daniel) reviewed one of our early drafts of our wireframe, which de
 ## Interview #3 - May 5:
 Reviewer #3 (Laura) previewed our presentation slides the day after our practice presentation in class. The interviewer walked her through the slides and gave a ‘mock’ recitation of what would be said/covered in each slide. The main goal of this interview was to see how the viewers reacted to and understood what we were saying, to see if they were engaged by it, and to see if they thought our project was worthy of being implemented in VR. She was initially asked if she thought the presentation gave a good overview of the topic and improved her understanding of the issue, to which she responded: “For sure. You covered everything in a well-ordered way and I feel like it all makes sense and is logically presented. I had heard bits and pieces about Qatar and the World Cup but this really put it all together for me and now I understand why it’s such a big deal.” When asked specifically about the VR section and whether it would make sense to have our project be picked, she responded: “You guys made it clear that having the experience in VR would enhance the viewer’s understanding of the plight of the worker by being able to walk in their shoes. My only critique is that there wasn’t anything specifically about why you should be picked and what makes it special.” This feedback led to us expanding our presentation and focusing more on why we should be picked out of everyone else in the class.
 
-###Ratings:
+### Ratings:
 - Understanding of the topic: 10
 - Understanding of the cultural context: 9
 - Engagement: 8
